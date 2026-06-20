@@ -1,0 +1,6 @@
+{
+  "name": "Bottle Shooter",
+  "description": "A polished, retro-inspired bottle shooter arcade web game with smooth physics, glass shatter particles, synthesized audio, moving platforms, and skeet-shooting pop-up modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
